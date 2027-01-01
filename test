@@ -1,3 +1,8 @@
 hello
 new
+<<<<<<< HEAD
 new1
+=======
+pr
+
+>>>>>>> new
